@@ -1,10 +1,18 @@
-# 🪄 AI as Craft
+<img src="./ai.png" alt="AI as Craft" width="100%">
 
-*Curated by Rebecca Orlov, founder of Epic Playdate.*
+<p align="center">
+  <em>Curated by Rebecca Orlov, founder of Epic Playdate.</em>
+</p>
 
-A growing collection of AI skills, agents, frameworks and workflows for curious creatives, ambitious thinkers and non-technical builders.
+<p align="center">
+  A growing collection of AI skills, agents, frameworks and workflows for curious creatives, ambitious thinkers and non-technical builders.
+</p>
 
-Human-led. Taste-driven.
+<p align="center">
+  <strong>Human-led. Taste-driven.</strong>
+</p>
+
+
 
 ## AI Skills & Capabilities
 
