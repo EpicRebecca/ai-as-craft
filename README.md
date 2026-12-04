@@ -41,6 +41,7 @@
 - [Security Audit](https://github.com/cloudflare/security-audit-skill) — AI-assisted software security review.
 - [Open Code Review](https://github.com/alibaba/open-code-review) — AI-assisted code review and software quality.
 - [Agent Desktop](https://github.com/vercel-labs/agent-desktop) — Desktop interaction capabilities for AI agents.
+- [Spotify Portal AI Plugins](https://github.com/spotify/portal-ai-plugins/) — Spotify's approach to connecting AI coding agents with enterprise knowledge, operational workflows, diagnostics and governed actions. Advanced; requires compatible Portal infrastructure.
 
 ---
 
