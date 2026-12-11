@@ -20,6 +20,7 @@
 - [Book-to-Skill](https://github.com/virgiliojr94/book-to-skill) — Transform knowledge into reusable AI capabilities.
 - [Superpowers](https://github.com/obra/superpowers) — Structured workflows for AI-powered building.
 - [Ponytail](https://github.com/DietrichGebert/ponytail) — Encourages simpler, more intentional AI development.
+- [Archify](https://github.com/tt-a1i/archify) — Transform complex ideas, systems, strategies and workflows into interactive diagrams, visual explainers and shareable HTML experiences. Free and open source; works with compatible AI agents.
 
 ## Agents & Digital Workforces
 
